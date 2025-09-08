@@ -66,7 +66,7 @@ const TruckDetailsPage = () => {
           {camper.gallery.map((img, idx) => (
             <img
               key={idx}
-              src={imageErrors.has(idx) ? '/placeholder-camper.jpg' : img.thumb}
+              src={imageErrors.has(idx) ? '/placeholder-camper.svg' : img.thumb}
               alt={`Gallery ${idx + 1}`}
               onError={() => setImageErrors(prev => new Set([...prev, idx]))}
             />

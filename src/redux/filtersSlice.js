@@ -4,7 +4,6 @@ const initialState = {
   location: '',
   equipment: [],
   vehicleType: [],
-  isFiltered: false,
 };
 
 const filtersSlice = createSlice({
@@ -36,10 +35,6 @@ const filtersSlice = createSlice({
       state.location = '';
       state.equipment = [];
       state.vehicleType = [];
-      state.isFiltered = false;
-    },
-    setFiltered: (state, action) => {
-      state.isFiltered = action.payload;
     },
   },
 });
@@ -49,13 +44,11 @@ export const {
   toggleEquipment,
   toggleVehicleType,
   clearFilters,
-  setFiltered,
 } = filtersSlice.actions;
 
 export const selectFilters = state => state.filters;
 export const selectLocation = state => state.filters.location;
 export const selectEquipment = state => state.filters.equipment;
 export const selectVehicleType = state => state.filters.vehicleType;
-export const selectIsFiltered = state => state.filters.isFiltered;
 
 export default filtersSlice.reducer;

@@ -68,7 +68,7 @@ const TruckCard = ({ camper }) => {
     <li className={styles.card}>
       <img
         className={styles.image}
-        src={imageError ? '/placeholder-camper.jpg' : gallery[0]?.thumb}
+        src={imageError ? '/placeholder-camper.svg' : gallery[0]?.thumb}
         alt={name}
         width={290}
         height={310}
