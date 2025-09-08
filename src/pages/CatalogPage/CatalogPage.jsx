@@ -96,21 +96,18 @@ const CatalogPage = () => {
       result = result.filter(camper => selectedTypes.includes(camper.form));
     }
 
+    console.log('Search results:', {
+      locationQuery,
+      selectedEquipment,
+      selectedTypes,
+      originalCount: safeCampers.length,
+      filteredCount: result.length,
+      result
+    });
+
     setFiltered(result);
     setVisibleCount(4);
   }, [campers, locationQuery, selectedEquipment, selectedTypes]);
-
-  useEffect(() => {
-    if (campers.length > 0 && filtered.length === 0) {
-      setFiltered(campers);
-    }
-  }, [campers, filtered.length]);
-
-  const handleClearFilters = () => {
-    dispatch(clearFilters());
-    setFiltered([]);
-    setVisibleCount(4);
-  };
 
   const safeCampers = Array.isArray(campers) ? campers : [];
   const safeFiltered = Array.isArray(filtered) ? filtered : [];
@@ -119,6 +116,18 @@ const CatalogPage = () => {
     locationQuery.trim() ||
     selectedEquipment.length > 0 ||
     selectedTypes.length > 0;
+
+  useEffect(() => {
+    if (campers.length > 0 && filtered.length === 0 && !hasActiveFilters) {
+      setFiltered(campers);
+    }
+  }, [campers, filtered.length, hasActiveFilters]);
+
+  const handleClearFilters = () => {
+    dispatch(clearFilters());
+    setFiltered([]);
+    setVisibleCount(4);
+  };
   const allResults = hasActiveFilters ? safeFiltered : safeCampers;
   const displayedCampers = allResults.slice(0, visibleCount);
   const hasMore = allResults.length > visibleCount;
@@ -194,7 +203,7 @@ const CatalogPage = () => {
             ? displayedCampers.map(camper => (
                 <TruckCard key={camper.id} camper={camper} />
               ))
-            : !loading && <p>No campers found. Try adjusting your filters.</p>}
+            : !loading && <p className={styles.noResults}>No campers found. Try adjusting your filters.</p>}
         </div>
 
         {hasMore && (
