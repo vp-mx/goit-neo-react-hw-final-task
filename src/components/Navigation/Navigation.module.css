@@ -1,0 +1,52 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  padding: 20px 80px;
+  border-bottom: 1px solid var(--border);
+  background: var(--white);
+  backdrop-filter: blur(10px);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logoWrapper {
+  width: 136px;
+  height: 16px;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  width: 136px;
+  height: 16px;
+}
+
+.links {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+}
+
+.link {
+  font-size: 1.125rem; /* 18px */
+  color: var(--main-dark);
+  text-decoration: none;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+  padding: 8px 0;
+}
+
+.link:hover {
+  color: var(--red-hover);
+}
+
+.active {
+  color: var(--red-hover);
+}

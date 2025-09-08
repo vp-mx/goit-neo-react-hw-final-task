@@ -1,0 +1,191 @@
+.container {
+  display: flex;
+  gap: 64px;
+  padding: 32px 80px;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.filters {
+  width: 360px;
+  min-width: 360px;
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border-radius: 12px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+}
+
+.locationTitle {
+  margin-top: 24px;
+  margin-bottom: 8px;
+  color: var(--gray);
+  font-size: 1rem; /* 16px */
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.inputContainer {
+  position: relative;
+  width: 100%;
+}
+
+.inputIcon {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gray);
+  pointer-events: none;
+}
+
+.input {
+  height: 56px;
+  background: var(--inputs);
+  border-radius: 12px;
+  width: 100%;
+  padding: 18px 20px 18px 52px;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+}
+
+.filtersHeader {
+  margin-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.filtersTitle {
+  color: var(--text);
+  font-size: 1rem; /* 16px */
+  font-weight: 500;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.resultsInfo {
+  display: flex;
+  align-items: center;
+}
+
+.resultsCount {
+  font-size: 0.875rem; /* 14px */
+  color: var(--text);
+  font-weight: 500;
+}
+
+.filterTitle {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--gray-light);
+  color: var(--main-dark);
+  font-size: 1.25rem; /* 20px */
+  font-weight: 600;
+  line-height: 1.4;
+  margin-top: 24px;
+}
+
+.filterGroup {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.results {
+  padding-top: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.resultsList {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.loadMoreWrapper {
+  display: flex;
+  justify-content: center;
+  padding: 8px 0 36px;
+}
+.searchButton {
+  width: 150px;
+  padding: 16px 20px;
+  background-color: var(--red);
+  color: var(--white);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px; /* 150% */
+  letter-spacing: -0.08px;
+  border: none;
+  border-radius: 200px;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+}
+
+.searchButton:hover {
+  background-color: var(--red-hover);
+}
+
+.loadMoreButton {
+  padding: 16px 60px;
+  background-color: var(--white);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -0.08px;
+  border: 1px solid var(--gray-light);
+  border-radius: 200px;
+  text-decoration: none;
+  display: inline-block;
+  transition: border 0.3s ease;
+}
+
+.loadMoreButton:hover {
+  border: 1px solid var(--red-hover);
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+  justify-content: flex-start;
+  width: fit-content;
+}
+
+.clearButton {
+  width: 150px;
+  padding: 16px 20px;
+  background-color: var(--gray-light);
+  color: var(--black);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -0.08px;
+  border: 1px solid var(--gray-light);
+  border-radius: 200px;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.clearButton:hover {
+  background-color: var(--gray);
+  border-color: var(--gray);
+}

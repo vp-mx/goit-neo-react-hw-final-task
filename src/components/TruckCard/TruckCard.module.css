@@ -1,0 +1,148 @@
+.card {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  padding: 24px;
+  transition: all 0.3s ease;
+  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.1);
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(16, 24, 40, 0.15);
+  transform: translateY(-2px);
+}
+
+.image {
+  width: 320px;
+  height: 340px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.titleBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.name {
+  font-size: 1.25rem; /* 20px */
+  font-weight: 600;
+  color: var(--main-dark);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.rating,
+.location {
+  font-size: 0.875rem; /* 14px */
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 400;
+}
+
+.ratingText {
+  border-bottom: 1px solid var(--main-dark);
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.priceBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.price {
+  font-size: 1.5rem; /* 24px */
+  font-weight: 600;
+  line-height: 1.33;
+  color: var(--main-dark);
+}
+
+.favoriteBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.favoriteBtn:hover svg {
+  transform: scale(1.1);
+  transition: 0.2s;
+}
+
+.description {
+  font-size: 14px;
+  color: var(--text);
+  margin: 14px 0;
+}
+
+.badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.badge {
+  background-color: var(--badges);
+  border-radius: 100px;
+  padding: 8px 16px;
+  font-size: 1rem; /* 16px */
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--main-dark);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.buttonWrapper {
+  display: flex;
+  justify-content: flex-start;
+}
